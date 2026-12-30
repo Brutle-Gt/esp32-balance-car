@@ -1,0 +1,38 @@
+# Secrets / local configuration
+secrets.h
+secrets.ino
+*.secret
+.env
+
+# Build outputs / caches
+build/
+_tmp_*/
+_tmp_*
+_build_*/
+*.bin
+*.elf
+*.map
+*.o
+*.d
+*.a
+.vscode/
+.idea/
+*.code-workspace
+
+# OS / editor temp files
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
+*.tmpdir
+*.log
+
+# Archives (not part of the showcase repo)
+*.zip
+*.7z
+*.rar
+
+# Local logs / extracted data
+*.csv
+*.jsonl
